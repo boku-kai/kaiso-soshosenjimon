@@ -1,0 +1,570 @@
+{
+ "id": "w041",
+ "repo": "kaiso-soshosenjimon",
+ "repository": "https://github.com/boku-kai/kaiso-soshosenjimon",
+ "title": "草書千字文",
+ "writer": "懐素",
+ "script": "草書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853734",
+   "title": "草書千字文.1冊",
+   "year": 1882,
+   "source": "https://dl.ndl.go.jp/pid/853734",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853734/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853734/images/001-1.jpg",
+     "thumb": "ndl/853734/thumbs/001-1.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000001",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1610,
+      116,
+      1371,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/001-2.jpg",
+     "thumb": "ndl/853734/thumbs/001-2.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000001",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      249,
+      116,
+      1361,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/002-1.jpg",
+     "thumb": "ndl/853734/thumbs/002-1.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000002",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1625,
+      107,
+      1304,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/002-2.jpg",
+     "thumb": "ndl/853734/thumbs/002-2.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000002",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      236,
+      107,
+      1389,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/003-1.jpg",
+     "thumb": "ndl/853734/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000003",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1650,
+      107,
+      1356,
+      2990
+     ]
+    },
+    {
+     "file": "ndl/853734/images/003-2.jpg",
+     "thumb": "ndl/853734/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000003",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      271,
+      107,
+      1379,
+      2990
+     ]
+    },
+    {
+     "file": "ndl/853734/images/004-1.jpg",
+     "thumb": "ndl/853734/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000004",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1610,
+      161,
+      1361,
+      2993
+     ]
+    },
+    {
+     "file": "ndl/853734/images/004-2.jpg",
+     "thumb": "ndl/853734/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000004",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      239,
+      161,
+      1371,
+      2993
+     ]
+    },
+    {
+     "file": "ndl/853734/images/005-1.jpg",
+     "thumb": "ndl/853734/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000005",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1610,
+      168,
+      1322,
+      2951
+     ]
+    },
+    {
+     "file": "ndl/853734/images/005-2.jpg",
+     "thumb": "ndl/853734/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000005",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      239,
+      168,
+      1371,
+      2951
+     ]
+    },
+    {
+     "file": "ndl/853734/images/006-1.jpg",
+     "thumb": "ndl/853734/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000006",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1625,
+      171,
+      1375,
+      2955
+     ]
+    },
+    {
+     "file": "ndl/853734/images/006-2.jpg",
+     "thumb": "ndl/853734/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000006",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      271,
+      171,
+      1354,
+      2955
+     ]
+    },
+    {
+     "file": "ndl/853734/images/007-1.jpg",
+     "thumb": "ndl/853734/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000007",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1620,
+      178,
+      1354,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/007-2.jpg",
+     "thumb": "ndl/853734/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000007",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      236,
+      178,
+      1384,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/008-1.jpg",
+     "thumb": "ndl/853734/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000008",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1610,
+      171,
+      1312,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/008-2.jpg",
+     "thumb": "ndl/853734/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000008",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      223,
+      171,
+      1387,
+      2987
+     ]
+    },
+    {
+     "file": "ndl/853734/images/009-1.jpg",
+     "thumb": "ndl/853734/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000009",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1630,
+      168,
+      1354,
+      2951
+     ]
+    },
+    {
+     "file": "ndl/853734/images/009-2.jpg",
+     "thumb": "ndl/853734/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000009",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      252,
+      168,
+      1378,
+      2951
+     ]
+    },
+    {
+     "file": "ndl/853734/images/010-1.jpg",
+     "thumb": "ndl/853734/thumbs/010-1.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000010",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1660,
+      158,
+      1307,
+      2955
+     ]
+    },
+    {
+     "file": "ndl/853734/images/010-2.jpg",
+     "thumb": "ndl/853734/thumbs/010-2.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000010",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      232,
+      158,
+      1428,
+      2955
+     ]
+    },
+    {
+     "file": "ndl/853734/images/011-1.jpg",
+     "thumb": "ndl/853734/thumbs/011-1.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000011",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1650,
+      171,
+      1305,
+      2951
+     ]
+    },
+    {
+     "file": "ndl/853734/images/011-2.jpg",
+     "thumb": "ndl/853734/thumbs/011-2.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000011",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      265,
+      171,
+      1385,
+      2951
+     ]
+    },
+    {
+     "file": "ndl/853734/images/012-1.jpg",
+     "thumb": "ndl/853734/thumbs/012-1.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000012",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      1680,
+      168,
+      1330,
+      2945
+     ]
+    },
+    {
+     "file": "ndl/853734/images/012-2.jpg",
+     "thumb": "ndl/853734/thumbs/012-2.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/853734/R0000012",
+     "width": 3229,
+     "height": 3287,
+     "rect": [
+      281,
+      168,
+      1399,
+      2945
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/853735",
+   "title": "草書千字文.2冊",
+   "year": 1882,
+   "source": "https://dl.ndl.go.jp/pid/853735",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853735/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853735/images/001.jpg",
+     "thumb": "ndl/853735/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000001",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      305,
+      117,
+      2721,
+      2952
+     ]
+    },
+    {
+     "file": "ndl/853735/images/002.jpg",
+     "thumb": "ndl/853735/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000002",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      336,
+      154,
+      2728,
+      2956
+     ]
+    },
+    {
+     "file": "ndl/853735/images/003.jpg",
+     "thumb": "ndl/853735/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000003",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      332,
+      158,
+      2684,
+      2976
+     ]
+    },
+    {
+     "file": "ndl/853735/images/004.jpg",
+     "thumb": "ndl/853735/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000004",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      362,
+      138,
+      2714,
+      2956
+     ]
+    },
+    {
+     "file": "ndl/853735/images/005.jpg",
+     "thumb": "ndl/853735/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000005",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      372,
+      154,
+      2724,
+      2956
+     ]
+    },
+    {
+     "file": "ndl/853735/images/006.jpg",
+     "thumb": "ndl/853735/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000006",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      339,
+      124,
+      2677,
+      2952
+     ]
+    },
+    {
+     "file": "ndl/853735/images/007.jpg",
+     "thumb": "ndl/853735/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000007",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      372,
+      114,
+      2718,
+      2952
+     ]
+    },
+    {
+     "file": "ndl/853735/images/008.jpg",
+     "thumb": "ndl/853735/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000008",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      389,
+      161,
+      2724,
+      2952
+     ]
+    },
+    {
+     "file": "ndl/853735/images/009.jpg",
+     "thumb": "ndl/853735/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000009",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      346,
+      127,
+      2681,
+      2952
+     ]
+    },
+    {
+     "file": "ndl/853735/images/010.jpg",
+     "thumb": "ndl/853735/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000010",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      403,
+      144,
+      2714,
+      2952
+     ]
+    },
+    {
+     "file": "ndl/853735/images/011.jpg",
+     "thumb": "ndl/853735/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000011",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      406,
+      154,
+      2721,
+      2956
+     ]
+    },
+    {
+     "file": "ndl/853735/images/012.jpg",
+     "thumb": "ndl/853735/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/853735/R0000012",
+     "width": 3355,
+     "height": 3214,
+     "rect": [
+      369,
+      124,
+      2677,
+      2952
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 771,
+  "books": [
+   {
+    "book": "草書千字文 (1882 年の刊本、上)",
+    "year": "1882",
+    "source": "https://dl.ndl.go.jp/pid/853734",
+    "holder": "国立国会図書館",
+    "count": 407,
+    "scripts": {
+     "草書": 407
+    }
+   },
+   {
+    "book": "草書千字文 (1882 年の刊本、下)",
+    "year": "1882",
+    "source": "https://dl.ndl.go.jp/pid/853735",
+    "holder": "国立国会図書館",
+    "count": 364,
+    "scripts": {
+     "草書": 364
+    }
+   }
+  ]
+ }
+}
